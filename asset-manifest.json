@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.js": "/COMP3104/static/js/main.92755ec9.js",
+    "main.js": "/COMP3104/static/js/main.75beaeef.js",
     "index.html": "/COMP3104/index.html",
-    "main.92755ec9.js.map": "/COMP3104/static/js/main.92755ec9.js.map"
+    "main.75beaeef.js.map": "/COMP3104/static/js/main.75beaeef.js.map"
   },
   "entrypoints": [
-    "static/js/main.92755ec9.js"
+    "static/js/main.75beaeef.js"
   ]
 }
